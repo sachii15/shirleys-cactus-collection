@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Shirley's Cactus Collection🌵</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+
+body{
+background:#faf7f0;
+color:#333;
+}
+
+
+
+.top{
+background:#6f8f65;
+color:white;
+text-align:center;
+padding:12px;
+font-size:14px;
+}
+
+
+
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+
+}
+
+
+.logo{
+
+font-family:"Playfair Display";
+font-size:28px;
+color:#52734d;
+
+}
+
+
+nav ul{
+
+display:flex;
+gap:30px;
+list-style:none;
+
+}
+
+
+nav a{
+
+text-decoration:none;
+color:#333;
+
+}
+
+
+
+
+.hero{
+
+height:85vh;
+background:
+linear-gradient(
+rgba(0,0,0,.35),
+rgba(0,0,0,.35)
+),
+url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+padding:8%;
+
+color:white;
+
+}
+
+
+
+.hero h1{
+
+font-family:"Playfair Display";
+font-size:70px;
+
+}
+
+
+
+.hero p{
+
+font-size:20px;
+max-width:500px;
+margin:20px 0;
+
+}
+
+
+
+.btn{
+
+display:inline-block;
+padding:14px 30px;
+background:#7c9a6d;
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin-right:10px;
+
+}
+
+
+.btn:hover{
+
+background:#52734d;
+
+}
+
+
+
+
+
+section{
+
+padding:70px 8%;
+
+}
+
+
+
+.title{
+
+text-align:center;
+font-family:"Playfair Display";
+font-size:45px;
+margin-bottom:40px;
+
+}
+
+
+
+
+
+.categories,
+.products,
+.features,
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+
+
+.card{
+
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px #ddd;
+transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.card img{
+
+width:100%;
+height:250px;
+object-fit:cover;
+
+}
+
+
+.card div{
+
+padding:20px;
+
+}
+
+
+
+.price{
+
+color:#6f8f65;
+font-size:20px;
+font-weight:bold;
+
+}
+
+
+
+button{
+
+background:#7c9a6d;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+color:white;
+cursor:pointer;
+
+}
+
+
+
+
+
+.features div{
+
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+
+}
+
+
+
+
+.story{
+
+display:flex;
+gap:50px;
+align-items:center;
+
+}
+
+
+.story img{
+
+width:45%;
+border-radius:30px;
+
+}
+
+
+
+.story h2{
+
+font-family:"Playfair Display";
+font-size:45px;
+
+}
+
+
+
+
+.gallery img{
+
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+
+}
+
+
+
+
+
+.review{
+
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+
+}
+
+
+
+
+
+.contact{
+
+background:#eee8dc;
+text-align:center;
+
+}
+
+
+
+
+footer{
+
+background:#304d30;
+color:white;
+padding:40px;
+text-align:center;
+
+}
+
+
+
+.whatsapp{
+
+position:fixed;
+right:30px;
+bottom:30px;
+background:#25D366;
+color:white;
+padding:18px;
+border-radius:50%;
+font-size:25px;
+
+}
+
+
+
+
+@media(max-width:800px){
+
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+nav ul{
+
+display:none;
+
+}
+
+
+.story{
+
+flex-direction:column;
+
+}
+
+
+.story img{
+
+width:100%;
+
+}
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="top">
+
+🌵 Free delivery | Hand-grown cactus & succulent plants
+
+</div>
+
+
+
+<nav>
+
+
+<div class="logo">
+🌵 Shirley's Cactus Collection
+</div>
+
+
+<ul>
+
+<li>Home</li>
+<li>Shop</li>
+<li>About</li>
+<li>Contact</li>
+
+</ul>
+
+
+</nav>
+
+
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+<h1>
+Bring Nature Home
+</h1>
+
+
+<p>
+Premium cactus and succulent plants grown with love from our family garden.
+</p>
+
+
+<a class="btn">
+Shop Plants
+</a>
+
+
+<a class="btn">
+Gift A Plant
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+Explore Collections
+</h2>
+
+
+
+<div class="categories">
+
+
+<div class="card">
+
+<img src="Cactus.jpg">
+
+<div>
+<h2>Cactus</h2>
+<p>Beautiful desert plants</p>
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="d6a2f8db4c6e1ac612d59204a43ce625.webp">
+
+<div>
+<h2>Succulents</h2>
+<p>Easy care greenery</p>
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="mini plants.webp">
+
+<div>
+<h2>Mini Plants</h2>
+<p>Perfect desk plants</p>
+</div>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+Our Collection 🌵
+</h2>
+
+
+
+<div class="products">
+
+
+
+<div class="card">
+
+<img src="Sansevieria Laurentii Snake House Plant.jpg">
+
+<div>
+
+<h2>Snake House Plant</h2>
+
+
+<p class="price">
+LKR 1500
+</p>
+
+<button>
+Order
+</button>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+<img src="Apus – Natural Succulent Potted Plant.webp">
+
+<div>
+
+<h2>Apus</h2>
+
+
+
+<p class="price">
+LKR 1500
+</p>
+
+<button>
+Order
+</button>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+<img src="Aurora – Natural Cactus Potted Plant.jpg">
+
+<div>
+
+<h2>Echeveria</h2>
+
+
+<p class="price">
+LKR 1000
+</p>
+
+<button>
+Order
+</button>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="Zebra plant.jpg">
+
+<div>
+
+<h2>Zebra Plant</h2>
+
+
+<p class="price">
+LKR 1200
+</p>
+
+<button>
+Order
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+Why Choose Us?
+</h2>
+
+
+
+<div class="features">
+
+
+<div>
+<h2>🌱</h2>
+<h3>Hand Grown</h3>
+<p>Every plant gets personal care.</p>
+</div>
+
+
+<div>
+<h2>🌵</h2>
+<h3>Unique Collection</h3>
+<p>Rare cactus varieties.</p>
+</div>
+
+
+<div>
+<h2>🎁</h2>
+<h3>Perfect Gifts</h3>
+<p>Memories that keep growing.</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="story">
+
+
+<img src="about.jpg">
+
+
+<div>
+
+
+<h2>
+The Heart Behind The Garden ❤️
+</h2>
+
+
+<p>
+
+My mother's love for plants created a garden full of patience, happiness and beautiful memories.
+
+Now we share that happiness with plant lovers everywhere.
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+Gallery 🌿
+</h2>
+
+
+<div class="gallery">
+
+
+<img src="https://images.unsplash.com/photo-1509223197845-458d87318791">
+
+
+<img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78">
+
+
+<img src="gallery.jpg">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+Customer Love ⭐
+</h2>
+
+
+
+<div class="review">
+
+★★★★★
+
+<br>
+
+"Beautiful plants and amazing service!"
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="contact">
+
+
+<h2 class="title">
+Let's Grow Together 🌵
+</h2>
+
+
+<p>
+
+WhatsApp:
+0772542623
+
+</p>
+
+
+<p>
+Instagram:
+@Shirley'sCactusCollection
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+
+<h2>
+🌵 Shirley's Cactus Collection
+</h2>
+
+<p>
+Small plants. Big happiness.
+</p>
+
+
+</footer>
+
+
+
+
+
+<a class="whatsapp">
+💬
+</a>
+
+
+
+</body>
+
+</html>
